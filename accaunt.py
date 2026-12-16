@@ -223,6 +223,7 @@ class Sign_in(QWidget):
                             self.close()
                             return
                         QMessageBox().warning(self, "Error!", "Error in username or password!")
+                    QMessageBox().warning(self, "Error!", "Error in username or password!")
             except FileNotFoundError:
                 QMessageBox().warning(self, "Warning", "You haven't registered yet!")
 
